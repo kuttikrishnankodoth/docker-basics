@@ -1,0 +1,12 @@
+FROM ubuntu:22.04
+
+WORKDIR /app
+
+# Copy the script
+COPY greeter.sh .
+
+# This makes the container behave like the greeter.sh command
+ENTRYPOINT ["/app/greeter.sh"]
+
+# Default argument if user doesn't provide one
+CMD ["World"]
